@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html>
+<head><title>NBA</title>
+<style>
+body{background:black;color:white;text-align:center;padding:20px;}
+.box{background:white;color:black;padding:20px;margin:20px;border-radius:10px;}
+h1{color:red;}
+.btn{background:orange;color:white;padding:10px;border-radius:5px;text-decoration:none;}
+</style>
+</head>
+<body>
+
+<h1>🏀 Invitation Match NBA</h1>
+
+<div class="box">
+<h2>76ers vs Pacers</h2>
+<p><strong>Quand :</strong> Demain soir à 20h</p>
+<p><strong>Où :</strong> Wells Fargo Center</p>
+<p>Viens voir ce match passionnant avec moi yassin benmessaoud on se retrouve a la station de métro</p>
+</div>
+
+</body>
+</html>
